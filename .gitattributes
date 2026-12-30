@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.onnx binary
+*.woff2 binary
+models/speech/** -text
+*.tflite binary
+*.bin binary

@@ -1,0 +1,126 @@
+{
+ "task": "eye",
+ "input": 160,
+ "mean": 0.45,
+ "std": 0.225,
+ "classes": [
+  "healthy",
+  "red_eye",
+  "cloudy_pupil",
+  "growth",
+  "lid_swelling",
+  "yellow_deposit"
+ ],
+ "temperature": 0.95,
+ "limits": [
+  null,
+  0.9,
+  0.35,
+  0.35,
+  0.68,
+  0.86
+ ],
+ "unsure_limit": 0.98,
+ "report": {
+  "train_photos": 1561,
+  "test_photos": 423,
+  "signs": {
+   "red_eye": {
+    "test_images": 162,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.636,
+     "raised_any_alarm": 0.765,
+     "auc_vs_healthy": 0.955
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.525,
+     "raised_any_alarm": 0.741,
+     "auc_vs_healthy": 0.94
+    }
+   },
+   "cloudy_pupil": {
+    "test_images": 22,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 1.0,
+     "raised_any_alarm": 1.0,
+     "auc_vs_healthy": 1.0
+    },
+    "like_webcam": {
+     "found_as_this_sign": 1.0,
+     "raised_any_alarm": 1.0,
+     "auc_vs_healthy": 1.0
+    }
+   },
+   "growth": {
+    "test_images": 53,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.925,
+     "raised_any_alarm": 0.943,
+     "auc_vs_healthy": 0.999
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.887,
+     "raised_any_alarm": 0.943,
+     "auc_vs_healthy": 0.997
+    }
+   },
+   "lid_swelling": {
+    "test_images": 58,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.741,
+     "raised_any_alarm": 0.862,
+     "auc_vs_healthy": 0.983
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.707,
+     "raised_any_alarm": 0.81,
+     "auc_vs_healthy": 0.97
+    }
+   },
+   "yellow_deposit": {
+    "test_images": 44,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.841,
+     "raised_any_alarm": 0.886,
+     "auc_vs_healthy": 1.0
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.818,
+     "raised_any_alarm": 0.841,
+     "auc_vs_healthy": 1.0
+    }
+   }
+  },
+  "clear_photo": {
+   "balanced_accuracy": 0.924,
+   "healthy_false_alarm": 0.048
+  },
+  "like_webcam": {
+   "balanced_accuracy": 0.904,
+   "healthy_false_alarm": 0.048
+  },
+  "whole_faces": {
+   "healthy": {
+    "photos": 2,
+    "raised_any_alarm": 0.0
+   }
+  },
+  "everyday_faces": {
+   "faces": 191,
+   "false_alarm_any": 0.037,
+   "unsure": 0.0,
+   "by_sign": {
+    "red_eye": 0.026,
+    "cloudy_pupil": 0.0,
+    "growth": 0.005,
+    "lid_swelling": 0.005,
+    "yellow_deposit": 0.005
+   }
+  }
+ }
+}

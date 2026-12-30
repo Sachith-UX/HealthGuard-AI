@@ -1,0 +1,121 @@
+{
+ "task": "skin",
+ "input": 160,
+ "mean": 0.45,
+ "std": 0.225,
+ "classes": [
+  "clear",
+  "acne",
+  "redness",
+  "dark_spots",
+  "crusted_sores"
+ ],
+ "temperature": 0.9,
+ "limits": [
+  null,
+  0.791,
+  0.881,
+  0.9,
+  null
+ ],
+ "unsure_limit": 0.98,
+ "report": {
+  "train_photos": 2459,
+  "test_photos": 663,
+  "signs": {
+   "acne": {
+    "test_images": 131,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.672,
+     "raised_any_alarm": 0.916,
+     "auc_vs_healthy": 0.975
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.595,
+     "raised_any_alarm": 0.855,
+     "auc_vs_healthy": 0.959
+    }
+   },
+   "redness": {
+    "test_images": 303,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.785,
+     "raised_any_alarm": 0.927,
+     "auc_vs_healthy": 0.999
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.677,
+     "raised_any_alarm": 0.855,
+     "auc_vs_healthy": 0.993
+    }
+   },
+   "dark_spots": {
+    "test_images": 75,
+    "active": true,
+    "clear_photo": {
+     "found_as_this_sign": 0.64,
+     "raised_any_alarm": 0.76,
+     "auc_vs_healthy": 0.979
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.573,
+     "raised_any_alarm": 0.707,
+     "auc_vs_healthy": 0.974
+    }
+   },
+   "crusted_sores": {
+    "test_images": 6,
+    "active": false,
+    "clear_photo": {
+     "found_as_this_sign": 0.0,
+     "raised_any_alarm": 0.333,
+     "auc_vs_healthy": 0.997
+    },
+    "like_webcam": {
+     "found_as_this_sign": 0.0,
+     "raised_any_alarm": 0.667,
+     "auc_vs_healthy": 0.995
+    }
+   }
+  },
+  "clear_photo": {
+   "balanced_accuracy": 0.849,
+   "healthy_false_alarm": 0.027
+  },
+  "like_webcam": {
+   "balanced_accuracy": 0.828,
+   "healthy_false_alarm": 0.02
+  },
+  "whole_faces": {
+   "clear": {
+    "photos": 32,
+    "raised_any_alarm": 0.031
+   },
+   "acne": {
+    "photos": 1,
+    "raised_any_alarm": 1.0
+   },
+   "redness": {
+    "photos": 5,
+    "raised_any_alarm": 1.0
+   },
+   "dark_spots": {
+    "photos": 3,
+    "raised_any_alarm": 0.333
+   }
+  },
+  "everyday_faces": {
+   "faces": 54,
+   "false_alarm_any": 0.148,
+   "unsure": 0.037,
+   "by_sign": {
+    "acne": 0.019,
+    "redness": 0.0,
+    "dark_spots": 0.093,
+    "crusted_sores": 0.0
+   }
+  }
+ }
+}

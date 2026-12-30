@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="hg-token" content="__TOKEN__">
+<title>HealthGuard AI</title>
+<link rel="icon" href="/web/icon.svg">
+<link rel="stylesheet" href="/web/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <nav aria-label="Main">
+    <div class="brand"><img src="/web/icon.svg" alt="" width="34" height="34"><span>HealthGuard</span></div>
+    <a href="#today">Today</a><a href="#trends">Trends</a><a href="#check">Check-up</a><a href="#plan">Plan</a><a href="#settings">Settings</a>
+    <div class="nav-status">
+      <p id="status" role="status"></p>
+      <button id="pause" class="on-dark"></button>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script src="/web/app.js"></script>
+</body>
+</html>

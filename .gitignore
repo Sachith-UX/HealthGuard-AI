@@ -1,0 +1,14 @@
+.venv/
+.tools/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
+healthguard-export*.json
+work/
+.venv-train/
+*.pth
